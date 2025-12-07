@@ -1,0 +1,13 @@
+﻿streamlit
+requests
+python-dotenv
+pandas
+matplotlib
+beautifulsoup4
+reportlab
+transformers
+torch
+sentencepiece
+pytest
+pytest-cov
+google-generativeai
